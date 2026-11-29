@@ -18,6 +18,7 @@ reader always knows which one they are looking at.
 ## Local runtime measurements
 
 - [Inkling 2 Mini in Strata on RTX 3090](docs/2026-11-29-inkling-strata-rtx3090.md) (2026-11-29): coding checks, short decode throughput and long-context latency.
+- [Inkling IQ3_S and helper follow-up on RTX 3090](docs/2026-11-29-inkling-gsq-helpers-rtx3090.md) (2026-11-29): two draft runtimes, concurrent Nano, and the LM Studio helper screen.
 
 ## Reproduce the current table (no GPU needed)
 
