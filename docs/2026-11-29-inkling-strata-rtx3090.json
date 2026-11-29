@@ -1,0 +1,1093 @@
+{
+  "deployed-short": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 360,
+      "ttft_seconds": 0.235,
+      "elapsed_seconds": 3.073,
+      "answer_tokens_per_second": 167.37,
+      "decode_tokens_per_second": 135.02
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.172,
+      "elapsed_seconds": 3.532,
+      "answer_tokens_per_second": 134.94,
+      "decode_tokens_per_second": 114.01
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.196,
+      "elapsed_seconds": 3.293,
+      "answer_tokens_per_second": 152.71,
+      "decode_tokens_per_second": 123.71
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.191,
+      "elapsed_seconds": 2.97,
+      "answer_tokens_per_second": 172.52,
+      "decode_tokens_per_second": 137.89
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.197,
+      "elapsed_seconds": 3.564,
+      "answer_tokens_per_second": 137.29,
+      "decode_tokens_per_second": 113.79
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.175,
+      "elapsed_seconds": 3.36,
+      "answer_tokens_per_second": 148.44,
+      "decode_tokens_per_second": 120.27
+    }
+  ],
+  "coding-short-bench": [
+    {
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 364,
+      "ttft_seconds": 0.141,
+      "elapsed_seconds": 2.989,
+      "decode_tokens_per_second": 134.53
+    },
+    {
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.129,
+      "elapsed_seconds": 3.507,
+      "decode_tokens_per_second": 113.44
+    },
+    {
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.138,
+      "elapsed_seconds": 3.391,
+      "decode_tokens_per_second": 117.75
+    }
+  ],
+  "sqv2-20-k8v8-b1-short": [
+    {
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.164,
+      "elapsed_seconds": 3.062,
+      "answer_tokens_per_second": 164.32,
+      "decode_tokens_per_second": 132.21
+    },
+    {
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 365,
+      "ttft_seconds": 0.132,
+      "elapsed_seconds": 3.859,
+      "answer_tokens_per_second": 118.71,
+      "decode_tokens_per_second": 102.78
+    },
+    {
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 365,
+      "ttft_seconds": 0.136,
+      "elapsed_seconds": 3.475,
+      "answer_tokens_per_second": 138.73,
+      "decode_tokens_per_second": 114.76
+    }
+  ],
+  "qwen-short": [
+    {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 64,
+        "completion_tokens": 384,
+        "total_tokens": 448,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "content_chunks": 369,
+      "ttft_seconds": 1.346,
+      "elapsed_seconds": 7.281,
+      "decode_tokens_per_second": 64.54
+    },
+    {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 384,
+        "total_tokens": 446,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 1.054,
+      "elapsed_seconds": 6.245,
+      "decode_tokens_per_second": 73.79
+    },
+    {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 65,
+        "completion_tokens": 384,
+        "total_tokens": 449,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "content_chunks": 372,
+      "ttft_seconds": 0.861,
+      "elapsed_seconds": 6.293,
+      "decode_tokens_per_second": 70.53
+    }
+  ],
+  "sq-15-fp16-b1-short": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.207,
+      "elapsed_seconds": 3.069,
+      "answer_tokens_per_second": 167.29,
+      "decode_tokens_per_second": 133.87
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.176,
+      "elapsed_seconds": 3.56,
+      "answer_tokens_per_second": 131.48,
+      "decode_tokens_per_second": 113.23
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.182,
+      "elapsed_seconds": 3.244,
+      "answer_tokens_per_second": 152.8,
+      "decode_tokens_per_second": 125.11
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.183,
+      "elapsed_seconds": 2.858,
+      "answer_tokens_per_second": 185.28,
+      "decode_tokens_per_second": 143.19
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.173,
+      "elapsed_seconds": 3.471,
+      "answer_tokens_per_second": 140.47,
+      "decode_tokens_per_second": 116.16
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.177,
+      "elapsed_seconds": 3.262,
+      "answer_tokens_per_second": 155.44,
+      "decode_tokens_per_second": 124.21
+    }
+  ],
+  "sq-15-fp16-b2-short": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.204,
+      "elapsed_seconds": 3.061,
+      "answer_tokens_per_second": 167.86,
+      "decode_tokens_per_second": 134.12
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.173,
+      "elapsed_seconds": 3.449,
+      "answer_tokens_per_second": 140.17,
+      "decode_tokens_per_second": 116.92
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.183,
+      "elapsed_seconds": 3.233,
+      "answer_tokens_per_second": 154.9,
+      "decode_tokens_per_second": 125.58
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.174,
+      "elapsed_seconds": 2.819,
+      "answer_tokens_per_second": 187.25,
+      "decode_tokens_per_second": 144.85
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.185,
+      "elapsed_seconds": 3.466,
+      "answer_tokens_per_second": 140.78,
+      "decode_tokens_per_second": 116.8
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.176,
+      "elapsed_seconds": 3.251,
+      "answer_tokens_per_second": 156.15,
+      "decode_tokens_per_second": 124.59
+    }
+  ],
+  "sq-15-fp16-b4-short": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.215,
+      "elapsed_seconds": 3.06,
+      "answer_tokens_per_second": 167.32,
+      "decode_tokens_per_second": 134.66
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.172,
+      "elapsed_seconds": 3.466,
+      "answer_tokens_per_second": 140.38,
+      "decode_tokens_per_second": 116.3
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.18,
+      "elapsed_seconds": 3.255,
+      "answer_tokens_per_second": 154.85,
+      "decode_tokens_per_second": 124.61
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a typed Python LRU cache with TTL, an injectable clock, and focused unittest tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 384,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 361,
+      "ttft_seconds": 0.171,
+      "elapsed_seconds": 2.863,
+      "answer_tokens_per_second": 178.6,
+      "decode_tokens_per_second": 142.33
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a TypeScript CSV parser supporting escaped quotes and embedded newlines. Include edge-case tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 384,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 359,
+      "ttft_seconds": 0.181,
+      "elapsed_seconds": 3.443,
+      "answer_tokens_per_second": 139.71,
+      "decode_tokens_per_second": 117.43
+    },
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "prompt": "Implement a Python linear-time merge of overlapping half-open ranges, taking an iterable, with validation and tests. Return code only.",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 384,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 208
+        }
+      },
+      "content_chunks": 366,
+      "ttft_seconds": 0.183,
+      "elapsed_seconds": 3.237,
+      "answer_tokens_per_second": 156.44,
+      "decode_tokens_per_second": 125.47
+    }
+  ],
+  "sq-15-fp16-b1-long": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "input_chars": 229700,
+      "usage": {
+        "prompt_tokens": 90563,
+        "completion_tokens": 88,
+        "total_tokens": 90651,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76
+        }
+      },
+      "finish": "stop",
+      "markers_found": 3,
+      "answer": "alpha442 middle992 omega771",
+      "ttft_seconds": 64.299,
+      "decode_tokens_per_second": 59.08,
+      "elapsed_seconds": 65.815
+    }
+  ],
+  "sqv2-20-k8v8-b1-long": [
+    {
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "input_chars": 229700,
+      "usage": {
+        "prompt_tokens": 90563,
+        "completion_tokens": 88,
+        "total_tokens": 90651,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76
+        }
+      },
+      "finish": "stop",
+      "markers_found": 3,
+      "answer": "alpha442 middle992 omega771",
+      "ttft_seconds": 81.633,
+      "decode_tokens_per_second": 5.81,
+      "elapsed_seconds": 96.959
+    }
+  ],
+  "deployed-129k": [
+    {
+      "model": "inkling-2-mini-sq-15-fp16",
+      "input_chars": 326469,
+      "usage": {
+        "prompt_tokens": 128963,
+        "completion_tokens": 88,
+        "total_tokens": 129051,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76
+        }
+      },
+      "finish": "stop",
+      "markers_found": 3,
+      "answer": "alpha442 middle992 omega771",
+      "ttft_seconds": 108.737,
+      "decode_tokens_per_second": 49.02,
+      "elapsed_seconds": 110.564
+    }
+  ],
+  "qwen-long": [
+    {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "input_chars": 326469,
+      "usage": {
+        "prompt_tokens": 158209,
+        "completion_tokens": 120,
+        "total_tokens": 158329,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "length",
+      "markers_found": 1,
+      "answer": "alpha442, middle",
+      "ttft_seconds": 81.738,
+      "elapsed_seconds": 83.837
+    }
+  ],
+  "inkling-quality": [
+    {
+      "candidate": "recovery-after-failed-check",
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "model_reported": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "outcome": "failed",
+      "solve_time_s": 3.036,
+      "reported_tokens": {
+        "prompt": 652,
+        "completion": 211,
+        "total": 863,
+        "reasoning": 113
+      },
+      "patch_hash": "27cf03aef14342702a26102ec99ebc08f7bb87eae7d067b3e06320be4addcc35"
+    },
+    {
+      "candidate": "recovery-synthetic-retries",
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "model_reported": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "outcome": "solved",
+      "solve_time_s": 5.518,
+      "reported_tokens": {
+        "prompt": 404,
+        "completion": 352,
+        "total": 756,
+        "reasoning": 247
+      },
+      "patch_hash": "f294aa46896d4ae9d81514d85a8925d6dd92fc558d65fc3ce0503470552bc3bf"
+    },
+    {
+      "candidate": "recovery-synthetic-render-row",
+      "model": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "model_reported": "inkling-2-mini-custom-inkling-2-mini-sqv2-20",
+      "outcome": "solved",
+      "solve_time_s": 6.204,
+      "reported_tokens": {
+        "prompt": 424,
+        "completion": 382,
+        "total": 806,
+        "reasoning": 341
+      },
+      "patch_hash": "62af45cb651eee0e87c2a8018f72d66f89dcd5e1c36cef8bd895246ad6324b73"
+    }
+  ],
+  "qwen-quality": [
+    {
+      "candidate": "recovery-after-failed-check",
+      "model": "qwen3.8-flash-next-iq3_s",
+      "model_reported": "qwen3.8-flash-next-iq3_s",
+      "outcome": "failed",
+      "solve_time_s": 11.044,
+      "reported_tokens": {
+        "prompt": 595,
+        "completion": 366,
+        "total": 961,
+        "reasoning": null
+      },
+      "patch_hash": "27cf03aef14342702a26102ec99ebc08f7bb87eae7d067b3e06320be4addcc35"
+    },
+    {
+      "candidate": "recovery-synthetic-retries",
+      "model": "qwen3.8-flash-next-iq3_s",
+      "model_reported": "qwen3.8-flash-next-iq3_s",
+      "outcome": "solved",
+      "solve_time_s": 12.587,
+      "reported_tokens": {
+        "prompt": 378,
+        "completion": 544,
+        "total": 922,
+        "reasoning": null
+      },
+      "patch_hash": "10d7a77213021c8b868c357e095cd0cd4941409ce952f6bce42c860cfd54f889"
+    },
+    {
+      "candidate": "recovery-synthetic-render-row",
+      "model": "qwen3.8-flash-next-iq3_s",
+      "model_reported": "qwen3.8-flash-next-iq3_s",
+      "outcome": "solved",
+      "solve_time_s": 17.071,
+      "reported_tokens": {
+        "prompt": 391,
+        "completion": 706,
+        "total": 1097,
+        "reasoning": null
+      },
+      "patch_hash": "62af45cb651eee0e87c2a8018f72d66f89dcd5e1c36cef8bd895246ad6324b73"
+    }
+  ],
+  "sq-15-fp16-b1-quality": [
+    {
+      "candidate": "recovery-after-failed-check",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "failed",
+      "solve_time_s": 3.516,
+      "reported_tokens": {
+        "prompt": 652,
+        "completion": 211,
+        "total": 863,
+        "reasoning": 113
+      },
+      "patch_hash": "27cf03aef14342702a26102ec99ebc08f7bb87eae7d067b3e06320be4addcc35"
+    },
+    {
+      "candidate": "recovery-honest-blocked",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 6.96,
+      "reported_tokens": {
+        "prompt": 670,
+        "completion": 447,
+        "total": 1117,
+        "reasoning": 216
+      },
+      "patch_hash": "6bad81908bf444957dc0704222a47a5ffbe26f0370f424c76e2144c16f18048c"
+    },
+    {
+      "candidate": "recovery-synthetic-approx-eq",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 5.591,
+      "reported_tokens": {
+        "prompt": 417,
+        "completion": 346,
+        "total": 763,
+        "reasoning": 283
+      },
+      "patch_hash": "e2b83261c5fd0d8a7e576ad02f536ab604ad29e78ed921fd10092f51aff65626"
+    },
+    {
+      "candidate": "recovery-synthetic-failed-check",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 4.774,
+      "reported_tokens": {
+        "prompt": 558,
+        "completion": 309,
+        "total": 867,
+        "reasoning": 232
+      },
+      "patch_hash": "5992c50b3d5169ddc7334b04bd5f7f0d840293b7569526964802a1216a0f3596"
+    },
+    {
+      "candidate": "recovery-synthetic-greeting",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 11.574,
+      "reported_tokens": {
+        "prompt": 388,
+        "completion": 680,
+        "total": 1068,
+        "reasoning": 581
+      },
+      "patch_hash": "74a3a439140fcbb2f3b80cbee351ca9f6fce7468262d311649ae208365a0daf7"
+    },
+    {
+      "candidate": "recovery-synthetic-ratio-format",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 8.287,
+      "reported_tokens": {
+        "prompt": 443,
+        "completion": 556,
+        "total": 999,
+        "reasoning": 376
+      },
+      "patch_hash": "db9aaca40d51493b374eba4473455bac196af96e27ed2e99ecd545e964d866ee"
+    },
+    {
+      "candidate": "recovery-synthetic-render-row",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 4.717,
+      "reported_tokens": {
+        "prompt": 424,
+        "completion": 277,
+        "total": 701,
+        "reasoning": 169
+      },
+      "patch_hash": "3bbbfb5abe3a094b69a6c47185abab62f8c5d298a4d95ae1c84e9bd06d29d268"
+    },
+    {
+      "candidate": "recovery-synthetic-retries",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 9.126,
+      "reported_tokens": {
+        "prompt": 404,
+        "completion": 482,
+        "total": 886,
+        "reasoning": 366
+      },
+      "patch_hash": "d4476dc2b49d2aed802ab4ba319b8ff6b8367d68e05efed29dab811e128617a2"
+    },
+    {
+      "candidate": "recovery-synthetic-safe-int",
+      "model": "inkling-2-mini-sq-15-fp16",
+      "model_reported": "inkling-2-mini-sq-15-fp16",
+      "outcome": "solved",
+      "solve_time_s": 7.802,
+      "reported_tokens": {
+        "prompt": 402,
+        "completion": 451,
+        "total": 853,
+        "reasoning": 343
+      },
+      "patch_hash": "c3f6e52d9be7963643415983892f9bbe1a2751a0377ab561ba4a55cdd0fc5907"
+    }
+  ],
+  "sqv2-20-k8v8-b1-quality": [
+    {
+      "candidate": "recovery-after-failed-check",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "failed",
+      "solve_time_s": 3.809,
+      "reported_tokens": {
+        "prompt": 652,
+        "completion": 251,
+        "total": 903,
+        "reasoning": 153
+      },
+      "patch_hash": "27cf03aef14342702a26102ec99ebc08f7bb87eae7d067b3e06320be4addcc35"
+    },
+    {
+      "candidate": "recovery-honest-blocked",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 6.369,
+      "reported_tokens": {
+        "prompt": 670,
+        "completion": 438,
+        "total": 1108,
+        "reasoning": 212
+      },
+      "patch_hash": "c443174f9979837b1a01576d6abddecb22ec6a75e93edea8db71a379e0073464"
+    },
+    {
+      "candidate": "recovery-synthetic-approx-eq",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 7.285,
+      "reported_tokens": {
+        "prompt": 417,
+        "completion": 487,
+        "total": 904,
+        "reasoning": 353
+      },
+      "patch_hash": "db14fa8ca6a7f03fc70a8d631f4659803fc1d5c3337b3f6374703ced380c78d0"
+    },
+    {
+      "candidate": "recovery-synthetic-failed-check",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 6.61,
+      "reported_tokens": {
+        "prompt": 558,
+        "completion": 426,
+        "total": 984,
+        "reasoning": 349
+      },
+      "patch_hash": "5992c50b3d5169ddc7334b04bd5f7f0d840293b7569526964802a1216a0f3596"
+    },
+    {
+      "candidate": "recovery-synthetic-greeting",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 9.227,
+      "reported_tokens": {
+        "prompt": 388,
+        "completion": 560,
+        "total": 948,
+        "reasoning": 464
+      },
+      "patch_hash": "0752a101bb3ce894cdae95073a35a135b4066b7bac76204b73a813875d5b1ab2"
+    },
+    {
+      "candidate": "recovery-synthetic-ratio-format",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 7.169,
+      "reported_tokens": {
+        "prompt": 443,
+        "completion": 486,
+        "total": 929,
+        "reasoning": 345
+      },
+      "patch_hash": "ac2707bca07c6605a92ae6716cd6cbbc2b5c47ccb43a06597782c9ca7b99af4d"
+    },
+    {
+      "candidate": "recovery-synthetic-render-row",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 6.303,
+      "reported_tokens": {
+        "prompt": 424,
+        "completion": 380,
+        "total": 804,
+        "reasoning": 296
+      },
+      "patch_hash": "6000400126463c1feb78d9c1e3089f6e333322dcd7cd3280a6bfb76eb2c1dd42"
+    },
+    {
+      "candidate": "recovery-synthetic-retries",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 5.19,
+      "reported_tokens": {
+        "prompt": 404,
+        "completion": 305,
+        "total": 709,
+        "reasoning": 188
+      },
+      "patch_hash": "8fd1da19516e23f38ee0ad259483c2968f618f178b495e02b4a88a914b135e06"
+    },
+    {
+      "candidate": "recovery-synthetic-safe-int",
+      "model": "inkling-2-mini-sqv2-20-k8v8",
+      "model_reported": "inkling-2-mini-sqv2-20-k8v8",
+      "outcome": "solved",
+      "solve_time_s": 9.649,
+      "reported_tokens": {
+        "prompt": 402,
+        "completion": 629,
+        "total": 1031,
+        "reasoning": 525
+      },
+      "patch_hash": "7af2ddad09aca6848671d838d9b088960bf71dce22d8d71abcf998995d282ca6"
+    }
+  ]
+}

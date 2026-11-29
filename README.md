@@ -15,6 +15,10 @@ reader always knows which one they are looking at.
 **Read the report:** <https://rafaelkyra.github.io/local-llm-fieldbook/>
 (generated from the data by `harness/build_report.py`; source in `docs/index.html`).
 
+## Local runtime measurements
+
+- [Inkling 2 Mini in Strata on RTX 3090](docs/2026-11-29-inkling-strata-rtx3090.md) (2026-11-29): coding checks, short decode throughput and long-context latency.
+
 ## Reproduce the current table (no GPU needed)
 
 ```bash
