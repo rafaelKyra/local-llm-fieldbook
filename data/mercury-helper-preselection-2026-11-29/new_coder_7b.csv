@@ -1,0 +1,2 @@
+model,decode_tps,prefill_approx_tps,speed_time_s,coding_hit,legal_parse_ok,legal_field_acc,loop_rep_rate,patch_len_tokens,legal_schema_mode,unload_ok
+qwen2.5-coder-7b-instruct,89.9,2888.0,0.54,True,True,1.0,0.0,16,True,True

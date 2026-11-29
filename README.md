@@ -20,6 +20,7 @@ reader always knows which one they are looking at.
 - [Inkling 2 Mini in Strata on RTX 3090](docs/2026-11-29-inkling-strata-rtx3090.md) (2026-11-29): coding checks, short decode throughput and long-context latency.
 - [Inkling IQ3_S and helper follow-up on RTX 3090](docs/2026-11-29-inkling-gsq-helpers-rtx3090.md) (2026-11-29): two draft runtimes, concurrent Nano, and the LM Studio helper screen.
 - [Local helper shortlist on RTX 3090](docs/2026-11-29-local-helper-shortlist-rtx3090.md) (2026-11-29): 210 exact-response probes and 36 executed Python repairs.
+- [Mercury-run LM Studio helper screening](data/mercury-helper-preselection-2026-11-29/README.md) (2026-11-29): six source CSVs, original harness, and reproducible screening ranking.
 
 ## Reproduce the current table (no GPU needed)
 

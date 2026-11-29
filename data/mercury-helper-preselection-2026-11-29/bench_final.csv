@@ -1,0 +1,9 @@
+model,decode_tps,prefill_approx_tps,speed_time_s,coding_hit,legal_parse_ok,legal_field_acc,loop_rep_rate,patch_len_tokens,legal_schema_mode,unload_ok
+inkling-2-mini-gsq-rco@iq3_s,102.0,787.6,2.22,True,False,0.0,0.0671,317,True,True
+mellum2.1-12b-a2.5b-thinking-mtp-i1,34.5,365.9,3.67,True,False,0.0,0.2706,362,True,True
+lfm-3-coder-claude-distill,244.9,4015.1,0.52,True,True,0.75,0.1125,331,True,True
+codepilot-local-1.5b,193.7,4548.2,0.57,False,True,1.0,0.0,3,True,True
+spark-x2.6-4b-dspark-paretrix@?,125.5,3101.4,0.96,False,False,0.0,0.1118,362,True,True
+nanbeige4-3b-thinking-2511-claude-4.5-opus-high-reasoning-distill-v2-heretic-i1,149.7,3999.3,0.73,False,,,0.228,350,,True
+lfm3-1.7b-claude-fable5.1,,,,,,,,,,True
+lfm3-1.7b-uncensored-msa,,,,,,,,,,True

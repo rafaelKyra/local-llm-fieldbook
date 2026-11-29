@@ -1,0 +1,2 @@
+model,decode_tps,prefill_approx_tps,speed_time_s,coding_hit,legal_parse_ok,legal_field_acc,loop_rep_rate,patch_len_tokens,legal_schema_mode,unload_ok
+qwen/qwen3-1.7b,163.5,3061.7,0.69,False,False,0.0,0.2351,394,True,True
